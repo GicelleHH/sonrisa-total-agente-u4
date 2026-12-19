@@ -1,0 +1,14 @@
+# Modelo gratuito de Google Gemini (AI Studio)
+LLM_API_KEY=tu_api_key_de_gemini_aqui
+LLM_MODEL=gemini-3.1-flash-lite
+LLM_FALLBACK_MODELS=gemini-2.5-flash,gemini-2.5-flash-lite
+
+# Trazabilidad y evaluacion en LangSmith
+LANGCHAIN_TRACING_V2=true
+LANGCHAIN_API_KEY=tu_api_key_de_langsmith_aqui
+LANGCHAIN_PROJECT=sonrisa-total-u4
+LANGCHAIN_ENDPOINT=https://api.smith.langchain.com
+
+# Opcional: Telegram si deseas conectar el bot en vivo mas adelante
+# TELEGRAM_BOT_TOKEN=
+# TELEGRAM_APPROVAL_CHAT_ID=

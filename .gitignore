@@ -1,0 +1,22 @@
+# Variables de entorno y secretos (OBLIGATORIO excluir .env)
+.env
+.env.*
+!env_example.txt
+
+# Entornos virtuales y cache Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Estado local en ejecucion y bases SQLite
+datos/*.sqlite
+datos/*.sqlite-*
+datos/auditoria.csv
+datos/solicitudes_u4.csv
+datos/gobernanza.json
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
